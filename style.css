@@ -1,0 +1,93 @@
+/* 🌊 Sea Side Theme */
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #FFE3B3; /* Light Sand */
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #26648E;
+}
+
+nav {
+  background-color: #26648E; /* Deep Blue */
+  padding: 1em;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+nav a {
+  color: #FFE3B3;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #53D2DC;
+}
+
+main {
+  padding: 40px 20px;
+}
+
+h1 {
+  color: #26648E;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #4F8FC0;
+}
+
+form {
+  margin-top: 20px;
+}
+
+input {
+  padding: 10px 15px;
+  width: 250px;
+  border: 2px solid #4F8FC0;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #26648E;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #53D2DC;
+  box-shadow: 0 0 5px #53D2DC;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #26648E;
+  color: #FFE3B3;
+  font-weight: bold;
+  border-radius: 10px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+button:hover {
+  background-color: #4F8FC0;
+  transform: scale(1.05);
+}
+
+#weatherResult {
+  margin-top: 30px;
+  background-color: #53D2DC;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  display: inline-block;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+#weatherResult h2 {
+  margin-top: 0;
+  color: #FFE3B3;
+}
